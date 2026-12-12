@@ -30,4 +30,4 @@ Future Improvements
 - Add data storage
 
 
-HTML Bootcamp – Session 01
+HTML Bootcamp – Session 02
